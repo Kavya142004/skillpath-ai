@@ -1,0 +1,52 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: skillpath
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?copy .env.example to .env first}
+      POSTGRES_DB: skillpath
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U skillpath"]
+      interval: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      retries: 10
+
+  app:
+    build: .
+    ports:
+      - "${APP_PORT:-8000}:8000"
+    environment:
+      # "development" lets the login cookie work on http://localhost. Use production with HTTPS.
+      ENVIRONMENT: ${ENVIRONMENT:-development}
+      DATABASE_URL: postgresql://skillpath:${POSTGRES_PASSWORD}@db:5432/skillpath
+      REDIS_URL: redis://redis:6379/0
+      JWT_SECRET: ${JWT_SECRET:?copy .env.example to .env first}
+      DEMO_PASSWORD: ${DEMO_PASSWORD:-}
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  # HTTPS for phones and tablets in the same Wi-Fi: https://<IP address of this computer>:8404
+  https:
+    image: caddy:2-alpine
+    ports:
+      - "${HTTPS_PORT:-8404}:8443"
+    volumes:
+      - ./https/Caddyfile:/etc/caddy/Caddyfile:ro
+      - https_data:/data
+    depends_on:
+      - app
+
+volumes:
+  db_data:
+  https_data:

@@ -1,0 +1,61 @@
+requirement,resume_line,covered
+Experience with building REST APIs,Built an API with Flask that serves data to a mobile app,1
+Experience with building REST APIs,Designed posters for the college festival in Photoshop,0
+You can work well in a team,Worked with four other students on our final project,1
+You can work well in a team,Implemented a compiler for a small language in C,0
+Good written and spoken English,English (fluent),1
+Good written and spoken English,"Languages: Hindi, Tamil",0
+Knowledge of relational databases,Designed MySQL tables and wrote SQL queries for a library system,1
+Knowledge of relational databases,Volunteer at a blood donation camp,0
+Bachelor's degree in computer science,"B.Tech in Computer Science and Engineering, 2023 to 2027",1
+Bachelor's degree in computer science,Won second place in a chess tournament,0
+Experience with machine learning models,Trained a convolutional neural network to recognise plant diseases,1
+Experience with machine learning models,Built a portfolio website with HTML and CSS,0
+Familiar with version control,"Used Git and GitHub for all projects, with pull requests",1
+Familiar with version control,Organised a coding club with 60 members,0
+Write automated tests for your code,Wrote unit tests with JUnit and reached 85% coverage,1
+Write automated tests for your code,Sold handmade cards online,0
+Experience with cloud platforms,Deployed a web application on AWS EC2,1
+Experience with cloud platforms,Repaired computers for neighbours,0
+Create user interfaces with a modern JavaScript framework,Developed a dashboard in React with charts,1
+Create user interfaces with a modern JavaScript framework,Measured the temperature with an Arduino,0
+Containerize applications,Packed the application with Docker and Docker Compose,1
+Containerize applications,Wrote a blog about travelling in Kerala,0
+Ability to explain technical topics to customers,Taught programming basics to 30 school children,1
+Ability to explain technical topics to customers,Implemented Dijkstra's algorithm in Java,0
+Analyze large amounts of data,Cleaned and visualised 2 million taxi trips with Pandas,1
+Analyze large amounts of data,Member of the college cricket team,0
+Develop mobile applications,Published an Android app for bus times,1
+Develop mobile applications,Set up a Linux server at home,0
+Knowledge of network security,"Found weak passwords and open ports in a test network, course on ethical hacking",1
+Knowledge of network security,Made a 2D platform game in Unity,0
+Strong knowledge of data structures and algorithms,Solved more than 400 problems on LeetCode,1
+Strong knowledge of data structures and algorithms,Photographer for the college magazine,0
+Set up continuous integration pipelines,GitHub Actions run the tests and build the image after every push,1
+Set up continuous integration pipelines,Summer internship in the accounting department,0
+Experience with agile development,Worked in two-week sprints with daily stand-up meetings during my internship,1
+Experience with agile development,Built a weather station with a Raspberry Pi,0
+Lead small projects,Team leader of a group of five in a national hackathon,1
+Lead small projects,Wrote SQL queries for monthly sales reports,0
+Program microcontrollers,Read sensors with an ESP32 in C++ and sent the values over MQTT,1
+Program microcontrollers,Built an online shop with Django,0
+Natural language processing,Classified movie reviews as positive or negative with BERT,1
+Natural language processing,Configured routers and switches in the CCNA course,0
+Administrate Linux servers,"Maintained the Ubuntu server of the department, with backups and updates",1
+Administrate Linux servers,Designed a logo for a start-up,0
+You write clean and readable code,Reviewed the code of other students and introduced a style guide,1
+You write clean and readable code,Trained for a half marathon,0
+Computer vision,Detected helmets of workers in camera pictures with YOLO and OpenCV,1
+Computer vision,Kept the accounts of the student council,0
+Improve the speed of slow database queries,Added indexes in PostgreSQL and made a report 20 times faster,1
+Improve the speed of slow database queries,Created wireframes in Figma,0
+Business intelligence dashboards,Made sales reports in Power BI,1
+Business intelligence dashboards,Implemented login with JWT in Express,0
+Object oriented programming,Built a library management system with classes and interfaces in Java,1
+Object oriented programming,Guitar player in a band,0
+Experience with microservices,Split a shop into five services that talk over RabbitMQ,1
+Experience with microservices,Drew statistics about rainfall in Excel,0
+Design of user experience,"Interviewed ten users, made prototypes in Figma and tested them",1
+Design of user experience,Wrote a kernel module for Linux,0
+Monitoring of applications in production,Grafana and Prometheus show the errors and response times of our app,1
+Monitoring of applications in production,Translated a poem from Marathi,0

@@ -1,0 +1,47 @@
+{
+  "version": "2026-12-26",
+  "people": 22352,
+  "training_people": 17881,
+  "test_people": 4471,
+  "skills": 74,
+  "careers": 14,
+  "career_share": 1,
+  "career_match": {
+    "accuracy": 0.5632,
+    "macro_f1": 0.3421,
+    "top3_accuracy": 0.8555,
+    "always_most_common": {
+      "accuracy": 0.4071,
+      "macro_f1": 0.0413,
+      "top3_accuracy": 0.6786
+    },
+    "found_per_career": {
+      "backend": 0.506,
+      "frontend": 0.388,
+      "fullstack": 0.819,
+      "mobile": 0.672,
+      "devops": 0.252,
+      "data-engineer": 0.257,
+      "data-scientist": 0.457,
+      "ai-engineer": 0.13,
+      "embedded": 0.643,
+      "desktop": 0.137,
+      "game": 0.175,
+      "security": 0.056,
+      "qa": 0.0,
+      "sysadmin": 0.03
+    }
+  },
+  "suggestions": {
+    "personal": {
+      "hit_5": 0.6511,
+      "hit_10": 0.7965,
+      "mean_reciprocal_rank": 0.4785
+    },
+    "popular_in_career": {
+      "hit_5": 0.4663,
+      "hit_10": 0.6202,
+      "mean_reciprocal_rank": 0.3397
+    }
+  }
+}

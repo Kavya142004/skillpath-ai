@@ -1,0 +1,143 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/hanken-grotesk';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Theme colors. Components use the names below, never raw color values. */
+/* The look comes from metro maps: white, one strong line color and round stations. */
+:root {
+  --font-body: 'Hanken Grotesk Variable', system-ui, sans-serif;
+  --font-code: ui-monospace, monospace;
+  --page: #f5f6f6;
+  --surface: #ffffff;
+  --hover: #eef0f0;
+  --line: #e0e3e3;
+  --line-strong: #bfc6c6;
+  --ink: #1a2021;
+  --muted: #5d6768;
+  --accent: #c43d12;
+  --accent-strong: #a3320e;
+  --accent-soft: #fde6dd;
+  --accent-ink: #a5330f;
+  --on-accent: #ffffff;
+  --focus: #c43d12;
+  --sidebar: #ffffff;
+  --sidebar-active: #fde6dd;
+  --on-sidebar: #1a2021;
+  --control-radius: 999px;
+  --card-radius: 18px;
+}
+:root.dark {
+  --page: #101415;
+  --surface: #1a2021;
+  --hover: #262e2f;
+  --line: #2d3637;
+  --line-strong: #4a5657;
+  --ink: #eef1f1;
+  --muted: #a3aeaf;
+  --accent: #f5764a;
+  --accent-strong: #ff8d65;
+  --accent-soft: #4a2316;
+  --accent-ink: #ffab8d;
+  --on-accent: #200a03;
+  --focus: #ffab8d;
+  --sidebar: #161b1c;
+  --sidebar-active: #4a2316;
+  --on-sidebar: #eef1f1;
+}
+
+@theme inline {
+  --font-sans: var(--font-body);
+  --font-mono: var(--font-code);
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-hover: var(--hover);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-ink: var(--accent-ink);
+  --color-on-accent: var(--on-accent);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-active: var(--sidebar-active);
+  --color-on-sidebar: var(--on-sidebar);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-ink: var(--danger-ink);
+  --color-serious-soft: var(--serious-soft);
+  --color-serious-ink: var(--serious-ink);
+  --color-warning-soft: var(--warning-soft);
+  --color-warning-ink: var(--warning-ink);
+  --color-success-soft: var(--success-soft);
+  --color-success-ink: var(--success-ink);
+  --radius-control: var(--control-radius);
+  --radius-card: var(--card-radius);
+}
+
+/* Status colors are the same in every theme: they always mean good, warning or bad. */
+:root {
+  color-scheme: light;
+  --danger: #c22f31;
+  --danger-soft: #fce8e7;
+  --danger-ink: #a32022;
+  --serious: #e8762c;
+  --warning: #e0ab1b;
+  --serious-soft: #fdeadd;
+  --serious-ink: #96420d;
+  --warning-soft: #fcf1d2;
+  --warning-ink: #755000;
+  --success-soft: #e0f3e4;
+  --success-ink: #14682a;
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --status-critical: #c22f31;
+  --status-high: #e8702a;
+  --status-medium: #e0a100;
+  --status-low: #8a97a6;
+  --status-good: #2f9e4d;
+}
+:root.dark {
+  color-scheme: dark;
+  --danger: #cf4a4b;
+  --danger-soft: #43201f;
+  --serious: #e98445;
+  --warning: #dfb443;
+  --danger-ink: #ffa3a0;
+  --serious-soft: #43291a;
+  --serious-ink: #ffb68a;
+  --warning-soft: #3d3112;
+  --warning-ink: #f3cc62;
+  --success-soft: #1a3a23;
+  --success-ink: #8ddb9f;
+  --series-1: #338ced;
+  --series-2: #e76624;
+  --series-3: #00a888;
+}
+
+@layer base {
+  html {
+    background: var(--page);
+    color: var(--ink);
+    font-family: var(--font-body);
+    -webkit-text-size-adjust: 100%;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  :focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

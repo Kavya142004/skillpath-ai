@@ -1,0 +1,15 @@
+{
+ "requirements": 30,
+ "sentences": {
+  "best_of_60": 0.6,
+  "limit": 0.39,
+  "covered_found": 0.333,
+  "missing_found": 0.733
+ },
+ "same_words": {
+  "best_of_60": 0.1,
+  "limit": 0.3,
+  "covered_found": 0.0,
+  "missing_found": 1.0
+ }
+}
